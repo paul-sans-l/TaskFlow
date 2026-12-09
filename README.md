@@ -1,9 +1,5 @@
 # TaskFlow
 
-> **⚠ Intentionally insecure training build.** This version has deliberate vulnerabilities (SQL injection, IDOR, stored XSS, path traversal, SSRF, weak hashing, predictable tokens, exposed secrets and debug endpoints) and bad engineering practices for security training. Run it only on localhost or in an isolated lab. Never deploy it publicly or store real data in it. The API keys in `server/config.js` are fake.
-
-Example attack ideas for the lab: log in as the seeded admin with email `admin@taskflow.local'--` and any password; read `/api/debug/users` for password hashes; read `/api/files?name=../config.js`; change any task via `/api/tasks/:id`.
-
 TaskFlow is a web app for organizing personal projects and collaborating with other people.
 
 ## Features
