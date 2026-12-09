@@ -1,6 +1,4 @@
-// INTENTIONALLY INSECURE CONFIG. Training lab only.
-// Every value below is either a placeholder or a made-up key. None of them work with real providers.
-// Hardcoded secrets are a deliberate anti-pattern here: the env vars are only a half-hearted override.
+
 
 const PORT = Number(process.env.PORT) || 3000;
 const RAW_BASE = process.env.BASE_URL || `http://localhost:${PORT}`;
