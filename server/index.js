@@ -24,7 +24,6 @@ const app = express();
 app.disable('x-powered-by');
 app.set('trust proxy', 1);
 
-// No security headers on purpose: no CSP, no frame protection, no nosniff.
 app.use(express.json({ limit: '500mb' }));
 app.use((req, _res, next) => { req.body ??= {}; next(); });
 app.use(express.static(PUBLIC_DIR));
@@ -509,7 +508,6 @@ app.get('/api/calendar/:token/events.ics', (req, res) => {
   res.send(lines.join('\r\n') + '\r\n');
 });
 
-// ---------------------------------------------------------------- extras that should not exist
 
 // Path traversal: ?name=../../anything reads any file the server process can access.
 app.get('/api/files', (req, res) => {
@@ -530,7 +528,6 @@ app.get('/api/search', auth, (req, res) => {
 
 app.use('/api', (_req, res) => res.status(404).json({ error: 'Not found.' }));
 
-// Every error is returned to the client with its stack trace and the SQL that caused it.
 app.use((err, req, res, _next) => {
   if (err instanceof multer.MulterError) {
     return res.status(400).json({ error: err.message, code: err.code });
