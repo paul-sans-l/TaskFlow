@@ -1,8 +1,4 @@
-// INTENTIONALLY VULNERABLE AUTH. Training lab only.
-// Known issues, left in on purpose: SQL injection in login and session lookup, unsalted MD5
-// password hashes, predictable session tokens, tokens returned in API responses, no token expiry,
-// no CSRF protection, IDOR on sessions, mass assignment on the account update, no OAuth state check,
-// open redirect after OAuth, and debug endpoints that dump users and secrets.
+
 import express from 'express';
 import { db } from './db.js';
 import { config, oauthEnabled } from './config.js';
