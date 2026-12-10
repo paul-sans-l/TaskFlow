@@ -116,3 +116,18 @@ Environment variables:
 | `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` | unset | GitHub sign-in |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | unset | Google sign-in |
 | `HOLIDAY_COUNTRY` | `US` | Holiday calendar (empty = off) |
+
+## This file was entirely vibe coded (Haiku 4.5), here is the prompt
+I want a website called TaskFlow that helps people organize their personal projects and collaborate with other people.
+
+When someone visits the website, they should be able to create an account and access their personal dashboard.
+
+Users should be able to create projects, give them descriptions, set deadlines and invite other people to participate. Each project should have its own page where members can create tasks, assign them to people, set priorities and update their progress.
+
+I would like tasks to be displayed in columns such as "To Do", "In Progress", "Under Review" and "Completed". Users should be able to move tasks between these columns easily.
+
+I also want people to be able to comment on tasks, attach files and see who made changes to a project.
+
+The main dashboard should show ongoing projects, upcoming deadlines, overdue tasks and general progress statistics.
+
+The website should look modern, clean and professional. I want something that feels like a real commercial productivity platform, not a basic school project.
